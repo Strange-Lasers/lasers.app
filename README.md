@@ -6,7 +6,7 @@ Static site built with [Eleventy](https://www.11ty.dev/) for Cloudflare Workers 
 
 ## Development
 
-Install Node.js 22 or newer, then restore the locked dependencies and start the preview:
+Install Node.js 22.19.0 or newer, then restore the locked dependencies and start the preview:
 
 ```bash
 npm ci
